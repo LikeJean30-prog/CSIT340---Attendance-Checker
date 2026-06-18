@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Attendance Checker</title>
+        <link rel="stylesheet" href="script.css">
+        <script src="script.js" defer></script>
+    </head>     
+    <body>
+        <div class="sidebar">
+            <p id="p1" onclick="displayClass('mathclass')">Math</p>
+            <p id="p2" onclick="displayClass('politicsclass')">Politics</p>
+            <p id="p3" onclick="displayClass('englishclass')">English</p>
+        </div>
+        <div class="main-content">
+            <div id='mathclass' style="display: flex; gap:5px;"></div>
+            <div id='politicsclass' style="display: flex; gap:5px;"></div>
+            <div id='englishclass' style="display: flex; gap:5px;"></div>
+        </div>
+
+   <!--    <div>
+                <div id class = mathclass style="display: flex; gap:5px;"></div>
+                <button id="attend" onclick="addStudent()">Add Student</button>
+                <button id="absent" onclick="removeStudent()">Remove Student</button>
+        </div>
+--> 
+    </body>
+</html>
