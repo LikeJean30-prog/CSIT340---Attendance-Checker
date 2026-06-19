@@ -104,13 +104,10 @@ function displayClass(className) {
 }
 
 function refresh() {
-    const attendance = document.getElementById("attendance-content");
-    if (attendance && attendance.style.display === "block") {
-        renderSelectedClass();
-    } else {
-        renderAllClasses();
-    }
+    renderSelectedClass();
     highlightSelectedClass();
+    document.getElementById("name").value = "";
+    document.getElementById("time").value = ""; 
 }
 
 function attend() {
@@ -128,11 +125,9 @@ function attend() {
         return;
     }
 
-    classData.push({ name, timestamp: time });
-    renderSelectedClass();  
+    classData.push({ name: name, timestamp: time });
 
-    document.getElementById("name").value = "";
-    document.getElementById("time").value = "";
+    
 }
 
 window.onload = function () {
