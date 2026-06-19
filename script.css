@@ -1,0 +1,55 @@
+body{
+    font-family:"Poppins", "Times New Roman", "serif"; 
+}
+
+#sidebar{
+    position:absolute; 
+    left:0; 
+    top:0;
+    display:flex;
+    flex-direction:column;
+    width:100px;
+    height:100vh;
+    background-color:maroon; 
+    color:white;
+    text-emphasis: center;
+}
+
+#sidebar h1{
+    color:white;
+}
+
+/*
+#p1{
+    display:none;
+}
+
+#p2{
+    display:none;
+}
+
+#p3{
+    display:none
+}*/
+
+#main-content{
+    margin-left:110px;
+    margin-top:25px;
+    
+    gap:10px;
+}
+
+#mathclass{
+    display:flex;
+    gap:20px;
+}
+
+#politicsclass{
+    display:flex;
+    gap:20px;
+}
+
+#englishclass{
+    display:flex;
+    gap:20px;
+}
