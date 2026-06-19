@@ -16,26 +16,23 @@
         </div> 
 
         <div id="main-content">
-            <label>Name:</label>
-            <input type="text" id="name" placeholder="ex. Juan dela Cruz"><br><br>
-            <label>Time stamp:</label>
-            <input type="time" id="time"><br><br>
-            <label>Select Class:</label>
-            <select id="class">
-                <option value="mathclass">Math</option>
-                <option value="politicsclass">Politics</option>
-                <option value="englishclass">English</option>
-            </select>
+            <div id="form-container">
+                <label>Name:</label>
+                <input type="text" id="name" placeholder="ex. Juan dela Cruz"><br><br>
+                <label>Time stamp:</label>
+                <input type="time" id="time"><br><br>
 
-            <br><br>
-            <button onClick="attend()">Attend</button>
-            <button onClick="refresh()">Refresh</button>
+                <button onClick="attend()">Attend</button>
+                <button onClick="refresh()">Refresh</button>
+            </div>
 
-            <br><br><br>
-
-            <ul id="mathclass"></ul>
-            <ul id="politicsclass"></ul>
-            <ul id="englishclass"></ul>
+            <div id="attendance-content" style="display:none;">
+                <button onClick="showForm()">Back</button>
+                <h2 id="attendance-title"></h2>
+                <ul id="mathclass"></ul>
+                <ul id="politicsclass"></ul>
+                <ul id="englishclass"></ul>
+            </div>
         </div>
 
     </body>
